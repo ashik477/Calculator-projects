@@ -1,1 +1,2 @@
-Click here : calculator-projectsxs.netlify.app
+Click here :https://calculator-projectsxs.netlify.app/
+
